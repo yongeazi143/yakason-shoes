@@ -7,3 +7,20 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+## Commands
+
+```bash
+npm run dev
+npm run lint
+npm run build
+```
+
+`package.json` does not define a test script.
+
+## Project layout
+
+- Next.js routes and layouts live in `src/app/`.
+- Shared UI lives in `src/components/`.
+- The `@/*` alias maps to `src/*`.
+- Company, branding, contact, and SEO values live in `src/lib/constants/site.ts`.
